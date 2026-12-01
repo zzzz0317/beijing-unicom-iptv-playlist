@@ -325,5 +325,15 @@ http://iptv.local:8080/rtp/239.3.1.114:3004
 http://iptv.local:8080/rtp/239.3.1.144:3005
 #EXTINF:-1 channel-number="412" tvg-id="412" tvg-name="四川卫视4K超高清" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/SiChuan.png" group-title="卫视超高清" zz-definition="UHD",四川卫视4K超高清
 http://iptv.local:8080/rtp/239.3.1.131:3001
+#EXTINF:-1 channel-number="413" tvg-id="413" tvg-name="天津卫视4K超高清",天津卫视4K超高清
+http://iptv.local:8080/rtp/239.3.1.178:3011
+#EXTINF:-1 channel-number="414" tvg-id="414" tvg-name="辽宁卫视4K超高清",辽宁卫视4K超高清
+http://iptv.local:8080/rtp/239.3.1.171:3008
+#EXTINF:-1 channel-number="415" tvg-id="415" tvg-name="贵州卫视4K超高清",贵州卫视4K超高清
+http://iptv.local:8080/rtp/239.3.1.170:3007
+#EXTINF:-1 channel-number="416" tvg-id="416" tvg-name="重庆卫视4K超高清",重庆卫视4K超高清
+http://iptv.local:8080/rtp/239.3.1.177:3009
+#EXTINF:-1 channel-number="417" tvg-id="417" tvg-name="江西卫视4K超高清",江西卫视4K超高清
+http://iptv.local:8080/rtp/239.3.1.176:3010
 #EXTINF:-1 channel-number="421" tvg-id="421" tvg-name="北京卫视4K超高清" tvg-logo="https://raw.githubusercontent.com/zzzz0317/beijing-unicom-iptv-playlist/refs/heads/main/img/WeiShi/BeiJing.png" group-title="北京超高清" zz-definition="UHD" zz-raw-name="BRTV北京卫视超高清HDR",北京卫视4K超高清
 http://iptv.local:8080/rtp/239.3.1.118:8001

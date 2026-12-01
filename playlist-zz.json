@@ -3778,6 +3778,96 @@
     },
     "timeshift": {}
   },
+  "天津卫视4K超高清": {
+    "name": "天津卫视4K超高清",
+    "id_sys": "00000001000000050000000000000667",
+    "chno": 413,
+    "tvg_id": 413,
+    "tvg_name": "天津卫视4K超高清",
+    "logo": null,
+    "group_title": null,
+    "definition": null,
+    "flag": [],
+    "live": {
+      "bjunicom-multicast": {
+        "addr": "rtp://239.3.1.178:3011",
+        "type": "rtp"
+      }
+    },
+    "timeshift": {}
+  },
+  "辽宁卫视4K超高清": {
+    "name": "辽宁卫视4K超高清",
+    "id_sys": "00000001000000050000000000000664",
+    "chno": 414,
+    "tvg_id": 414,
+    "tvg_name": "辽宁卫视4K超高清",
+    "logo": null,
+    "group_title": null,
+    "definition": null,
+    "flag": [],
+    "live": {
+      "bjunicom-multicast": {
+        "addr": "rtp://239.3.1.171:3008",
+        "type": "rtp"
+      }
+    },
+    "timeshift": {}
+  },
+  "贵州卫视4K超高清": {
+    "name": "贵州卫视4K超高清",
+    "id_sys": "00000001000000050000000000000663",
+    "chno": 415,
+    "tvg_id": 415,
+    "tvg_name": "贵州卫视4K超高清",
+    "logo": null,
+    "group_title": null,
+    "definition": null,
+    "flag": [],
+    "live": {
+      "bjunicom-multicast": {
+        "addr": "rtp://239.3.1.170:3007",
+        "type": "rtp"
+      }
+    },
+    "timeshift": {}
+  },
+  "重庆卫视4K超高清": {
+    "name": "重庆卫视4K超高清",
+    "id_sys": "00000001000000050000000000000665",
+    "chno": 416,
+    "tvg_id": 416,
+    "tvg_name": "重庆卫视4K超高清",
+    "logo": null,
+    "group_title": null,
+    "definition": null,
+    "flag": [],
+    "live": {
+      "bjunicom-multicast": {
+        "addr": "rtp://239.3.1.177:3009",
+        "type": "rtp"
+      }
+    },
+    "timeshift": {}
+  },
+  "江西卫视4K超高清": {
+    "name": "江西卫视4K超高清",
+    "id_sys": "00000001000000050000000000000666",
+    "chno": 417,
+    "tvg_id": 417,
+    "tvg_name": "江西卫视4K超高清",
+    "logo": null,
+    "group_title": null,
+    "definition": null,
+    "flag": [],
+    "live": {
+      "bjunicom-multicast": {
+        "addr": "rtp://239.3.1.176:3010",
+        "type": "rtp"
+      }
+    },
+    "timeshift": {}
+  },
   "BRTV北京卫视超高清HDR": {
     "name": "BRTV北京卫视超高清HDR",
     "id_sys": "01010001000000050000000000005492",
