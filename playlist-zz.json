@@ -3784,10 +3784,13 @@
     "chno": 413,
     "tvg_id": 413,
     "tvg_name": "天津卫视4K超高清",
-    "logo": null,
-    "group_title": null,
-    "definition": null,
-    "flag": [],
+    "logo": "WeiShi/TianJin.png",
+    "group_title": "卫视超高清",
+    "definition": "UHD",
+    "flag": [
+      "uhd",
+      "group-province"
+    ],
     "live": {
       "bjunicom-multicast": {
         "addr": "rtp://239.3.1.178:3011",
@@ -3802,10 +3805,13 @@
     "chno": 414,
     "tvg_id": 414,
     "tvg_name": "辽宁卫视4K超高清",
-    "logo": null,
-    "group_title": null,
-    "definition": null,
-    "flag": [],
+    "logo": "WeiShi/LiaoNing.png",
+    "group_title": "卫视超高清",
+    "definition": "UHD",
+    "flag": [
+      "uhd",
+      "group-province"
+    ],
     "live": {
       "bjunicom-multicast": {
         "addr": "rtp://239.3.1.171:3008",
@@ -3820,10 +3826,13 @@
     "chno": 415,
     "tvg_id": 415,
     "tvg_name": "贵州卫视4K超高清",
-    "logo": null,
-    "group_title": null,
-    "definition": null,
-    "flag": [],
+    "logo": "WeiShi/GuiZhou.png",
+    "group_title": "卫视超高清",
+    "definition": "UHD",
+    "flag": [
+      "uhd",
+      "group-province"
+    ],
     "live": {
       "bjunicom-multicast": {
         "addr": "rtp://239.3.1.170:3007",
@@ -3838,10 +3847,13 @@
     "chno": 416,
     "tvg_id": 416,
     "tvg_name": "重庆卫视4K超高清",
-    "logo": null,
-    "group_title": null,
-    "definition": null,
-    "flag": [],
+    "logo": "WeiShi/ChongQing.png",
+    "group_title": "卫视超高清",
+    "definition": "UHD",
+    "flag": [
+      "uhd",
+      "group-province"
+    ],
     "live": {
       "bjunicom-multicast": {
         "addr": "rtp://239.3.1.177:3009",
@@ -3856,10 +3868,13 @@
     "chno": 417,
     "tvg_id": 417,
     "tvg_name": "江西卫视4K超高清",
-    "logo": null,
-    "group_title": null,
-    "definition": null,
-    "flag": [],
+    "logo": "WeiShi/JiangXi.png",
+    "group_title": "卫视超高清",
+    "definition": "UHD",
+    "flag": [
+      "uhd",
+      "group-province"
+    ],
     "live": {
       "bjunicom-multicast": {
         "addr": "rtp://239.3.1.176:3010",
